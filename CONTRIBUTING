@@ -1,0 +1,20 @@
+# Contributing to Calculator
+
+All contributions are welcome and greatly appreciated!
+
+You can contribute in many ways:
+
+- **Bug reports**: If you find a bug, please open an issue describing the problem and how to reproduce it.
+- **Bug fixes**: Pull requests that fix reported bugs are welcome.
+- **Documentation improvements**: Corrections, clarifications, or additions to the documentation are always helpful.
+- **Enhancements**: Ideas or code that improve existing features.
+- **Ideas**: Suggestions for new features or improvements are welcome, even if you don't plan to implement them yourself.
+
+## How to Contribute
+
+1. Fork the repository.
+2. Create a new branch for your change.
+3. Make your changes and commit them with clear messages.
+4. Push your branch and open a pull request.
+
+Thank you for helping improve this project!
